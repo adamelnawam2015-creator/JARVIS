@@ -19,7 +19,7 @@ jobs:
           unzip -q $M.zip
           cp -r $M/* Jarvis/app/src/main/assets/model-en-us/
       - run: gradle -p Jarvis assembleDebug
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with:
-          name: Jarvis-apk
+          archive: false
           path: Jarvis/app/build/outputs/apk/debug/app-debug.apk
